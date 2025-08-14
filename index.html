@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bar Mitzvá de Martín</title>
+  <meta name="description" content="Invitación a la Bar Mitzvá de Martín: detalles, RSVP y mapa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-inner container">
+      <h1>Bar Mitzvá de Martín</h1>
+      <p class="subtitle">¡Con mucha alegría te invitamos a celebrar este momento especial!</p>
+      <div class="pill">
+        <span>20 de septiembre de 2025</span> • <span>17:00</span>
+      </div>
+      <a class="cta" href="#rsvp">Confirmar asistencia</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container grid two">
+      <div>
+        <h2>Detalles del evento</h2>
+        <ul class="details">
+          <li><strong>Ceremonia:</strong> Sinagoga Beth El, Calle Mayor 123, Ciudad</li>
+          <li><strong>Fiesta:</strong> Salón Los Cedros, Avenida Central 456</li>
+          <li><strong>Código de vestimenta:</strong> Elegante</li>
+        </ul>
+        <div class="actions">
+          <a class="btn outline" id="add-google" target="_blank" rel="noopener">Añadir a Google Calendar</a>
+          <a class="btn outline" href="event.ics" download="Bar_Mitzva_Martin.ics">Descargar .ics</a>
+        </div>
+        <p class="note">Tu presencia es el mejor regalo. Si deseas, puedes dejar un mensaje para Martín en el formulario.</p>
+      </div>
+
+      <div>
+        <h2>Ubicación</h2>
+        <div class="map-wrap">
+          <!-- Reemplaza la URL del iframe con el enlace de tu ubicación en Google Maps Embed -->
+          <iframe
+            title="Mapa del evento"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153169!3d-37.81627974201844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ5JzAwLjYiUyAxNDTCsDU3JzE5LjQiRQ!5e0!3m2!1ses-419!2s!4v1715012345678"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="actions">
+          <a class="btn" target="_blank" rel="noopener"
+             href="https://maps.google.com/?q=Sinagoga%20Beth%20El%2C%20Calle%20Mayor%20123%2C%20Ciudad">Abrir en Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <h2>Sobre la Bar Mitzvá</h2>
+        <p>La Bar Mitzvá marca el momento en que un joven judío asume las responsabilidades religiosas de un adulto. Para Martín, este paso significa compromiso, crecimiento y alegría compartida con su familia y amigos.</p>
+      </div>
+    </section>
+
+    <section class="container" id="rsvp">
+      <h2>Confirma tu asistencia</h2>
+      <form id="rsvp-form" novalidate>
+        <div class="grid two">
+          <div class="field">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre" />
+            <small class="error">Este campo es obligatorio.</small>
+          </div>
+          <div class="field">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" required placeholder="tucorreo@ejemplo.com" />
+            <small class="error">Ingresa un correo válido.</small>
+          </div>
+        </div>
+
+        <div class="grid two">
+          <div class="field">
+            <label for="asistencia">¿Asistirás?</label>
+            <select id="asistencia" name="asistencia" required>
+              <option value="">Selecciona</option>
+              <option value="Sí">Sí</option>
+              <option value="No">No</option>
+              <option value="Tal vez">Tal vez</option>
+            </select>
+            <small class="error">Selecciona una opción.</small>
+          </div>
+          <div class="field">
+            <label for="acompanantes">Número de acompañantes</label>
+            <input id="acompanantes" name="acompanantes" type="number" min="0" max="10" value="0" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="mensaje">Mensaje para Martín (opcional)</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="¡Deja un saludo!"></textarea>
+        </div>
+
+        <div class="actions">
+          <button class="btn" type="submit" id="submit-btn">Enviar confirmación</button>
+          <span id="status" class="status" role="status" aria-live="polite"></span>
+        </div>
+
+        <p class="fallback">¿Prefieres escribir por correo? <a id="mailto-link" href="#">haz clic aquí</a>.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Con cariño, la familia de Martín · © 2025</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

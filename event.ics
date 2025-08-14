@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bar Mitzva Martin//Invite//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:martin-barmitzva-2025@example.com
+DTSTAMP:20240901T120000Z
+DTSTART;TZID=America/New_York:20250920T170000
+DTEND;TZID=America/New_York:20250920T210000
+SUMMARY:Bar Mitzvá de Martín
+DESCRIPTION:Ceremonia: Sinagoga Beth El, Calle Mayor 123, Ciudad.\nFiesta: Salón Los Cedros, Avenida Central 456.
+LOCATION:Sinagoga Beth El, Calle Mayor 123, Ciudad
+END:VEVENT
+END:VCALENDAR
